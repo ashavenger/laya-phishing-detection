@@ -15,6 +15,12 @@
   <a href="https://github.com/ashavenger/laya-phishing-detection/releases/tag/v1.0.0-weights">
     <img src="https://img.shields.io/badge/Weights_%26_Checkpoints-GitHub_Releases-10B981?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Releases"/>
   </a>
+  <a href="laya_v3/term_paper.pdf">
+    <img src="https://img.shields.io/badge/Paper-Term_Paper_PDF-EF4444?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Term Paper PDF"/>
+  </a>
+  <a href="presentations/Laya_Phishing_Detection_SOTA_Kinetic_Morph_v4.pptx">
+    <img src="https://img.shields.io/badge/Slides-Kinetic_Morph_v4_PPTX-D97706?style=for-the-badge&logo=microsoftpowerpoint&logoColor=white" alt="Kinetic Morph v4 Presentation"/>
+  </a>
 </p>
 
 <p align="center">
@@ -181,7 +187,7 @@ Because `ModernBERT-Large` checkpoints are **~1.61 GB each** (above Git's 100 Mi
 | **`best_laya_v2_model.pt`** | **S4** | `1,607.19 MB` | `7f960f41c5ade103` | Mixed-batch V2 checkpoint trained on Tranco + PhishTank (`laya_v2_output/best_laya_model.pt`) |
 | **`best_laya_finetuned_v1.pt`** | **S4** | `1,607.19 MB` | `69a9457f10c2bceb` | Initial V2 fine-tuning run checkpoint (`laya_finetuned_output/best_laya_model.pt`) |
 | **`best_laya_finetuned_v1.safetensors`** | **S4** | `1,607.13 MB` | `63eff0f785060f81` | Zero-pickle `safetensors` weight mirror (`laya_finetuned_output/best_laya_model.safetensors`) |
-| **`laya_training_datasets.zip`** | **S4–S5** | `36.58 MB` | See `SHA256SUMS.txt` | Raw `phishtank_valid.csv` + `english_train{,_v3,_v4}.parquet` training splits *(stored in Releases so Git clones stay clean)* |
+| **`laya_training_datasets.zip`** | **S4–S5** | `36.58 MB` | `4e400e9765cf713c` | Raw `phishtank_valid.csv` + `english_train{,_v3,_v4}.parquet` training splits *(stored in Releases so Git clones stay clean)* |
 
 ---
 
