@@ -1,0 +1,588 @@
+{
+  "dataset_summary": {
+    "train_size": 485451,
+    "val_size": 7467,
+    "test_size": 4855,
+    "test_benign_count": 1158,
+    "test_phish_count": 3697
+  },
+  "random_split_setting": {
+    "roy_rf": {
+      "accuracy": 0.9248666666666666,
+      "roc_auc": 0.9147078358141101,
+      "pr_auc": 0.8158469115376494,
+      "macro_f1": 0.8441475467759032,
+      "precision": 0.8989485981308412,
+      "recall": 0.6173285198555957,
+      "fpr": 0.013832253937794834,
+      "tpr": 0.6173285198555957,
+      "brier": 0.06116324423185206,
+      "ece": 0.006462431111549641,
+      "nll": 0.22167581845645618,
+      "confusion_matrix": {
+        "tn": 12334,
+        "fp": 173,
+        "fn": 954,
+        "tp": 1539
+      }
+    },
+    "char_lr": {
+      "accuracy": 0.9628,
+      "roc_auc": 0.9887756719053215,
+      "pr_auc": 0.9657300464787127,
+      "macro_f1": 0.934355064468346,
+      "precision": 0.8674515761488796,
+      "recall": 0.9161652627356599,
+      "fpr": 0.027904373550811545,
+      "tpr": 0.9161652627356599,
+      "brier": 0.03346950982315232,
+      "ece": 0.0666541268456441,
+      "nll": 0.13320368913183558,
+      "confusion_matrix": {
+        "tn": 12158,
+        "fp": 349,
+        "fn": 209,
+        "tp": 2284
+      }
+    }
+  },
+  "domain_disjoint_setting": {
+    "roy_rf": {
+      "uncalibrated": {
+        "accuracy": 0.6374871266735325,
+        "roc_auc": 0.7933042615424073,
+        "pr_auc": 0.9330710937378557,
+        "macro_f1": 0.6235859805248651,
+        "precision": 0.9631755141080822,
+        "recall": 0.5447660265079795,
+        "fpr": 0.06649395509499137,
+        "tpr": 0.5447660265079795,
+        "brier": 0.2609018511369712,
+        "ece": 0.28616032215723747,
+        "nll": 0.777842627574443,
+        "confusion_matrix": {
+          "tn": 1081,
+          "fp": 77,
+          "fn": 1683,
+          "tp": 2014
+        }
+      },
+      "calibrated": {
+        "accuracy": 0.7660144181256436,
+        "roc_auc": 0.7933042615424073,
+        "pr_auc": 0.9330710937378557,
+        "macro_f1": 0.6065220282256707,
+        "precision": 0.8013650270651919,
+        "recall": 0.9210170408439275,
+        "fpr": 0.7288428324697754,
+        "tpr": 0.9210170408439275,
+        "brier": 0.1504084689303195,
+        "ece": 0.0656307967797418,
+        "nll": 0.44106376852584667,
+        "confusion_matrix": {
+          "tn": 314,
+          "fp": 844,
+          "fn": 292,
+          "tp": 3405
+        }
+      },
+      "bootstrap_95_ci": {
+        "accuracy": {
+          "mean": 0.7660490216271885,
+          "ci_95_low": 0.7548918640576725,
+          "ci_95_high": 0.7775540679711638,
+          "std": 0.005899785698782111
+        },
+        "roc_auc": {
+          "mean": 0.7932523210383103,
+          "ci_95_low": 0.7810648943827241,
+          "ci_95_high": 0.8047171536582458,
+          "std": 0.006234474563218075
+        },
+        "pr_auc": {
+          "mean": 0.9330907521918573,
+          "ci_95_low": 0.9275328256926533,
+          "ci_95_high": 0.938612499962921,
+          "std": 0.0029592263275894115
+        },
+        "macro_f1": {
+          "mean": 0.6062855010600138,
+          "ci_95_low": 0.5898957946542116,
+          "ci_95_high": 0.622523876105625,
+          "std": 0.008347462715274648
+        },
+        "precision": {
+          "mean": 0.8013673869643462,
+          "ci_95_low": 0.7900978035701951,
+          "ci_95_high": 0.8126489354023818,
+          "std": 0.005955645742979054
+        },
+        "recall": {
+          "mean": 0.9211179073033091,
+          "ci_95_low": 0.9129086464749568,
+          "ci_95_high": 0.9297064997005785,
+          "std": 0.0043514135001557885
+        },
+        "fpr": {
+          "mean": 0.7292348376614318,
+          "ci_95_low": 0.7043801220178474,
+          "ci_95_high": 0.7541260978257294,
+          "std": 0.013024794322535775
+        },
+        "tpr": {
+          "mean": 0.9211179073033091,
+          "ci_95_low": 0.9129086464749568,
+          "ci_95_high": 0.9297064997005785,
+          "std": 0.0043514135001557885
+        }
+      },
+      "base_rate_table": [
+        {
+          "base_rate": 0.1,
+          "base_rate_pct": "10.00%",
+          "tpr": 0.9210170408439275,
+          "fpr": 0.7288428324697754,
+          "operational_precision": 0.12312070274715053,
+          "operational_precision_pct": "12.31%"
+        },
+        {
+          "base_rate": 0.05,
+          "base_rate_pct": "5.00%",
+          "tpr": 0.9210170408439275,
+          "fpr": 0.7288428324697754,
+          "operational_precision": 0.06236137291022051,
+          "operational_precision_pct": "6.24%"
+        },
+        {
+          "base_rate": 0.01,
+          "base_rate_pct": "1.00%",
+          "tpr": 0.9210170408439275,
+          "fpr": 0.7288428324697754,
+          "operational_precision": 0.01260347139031269,
+          "operational_precision_pct": "1.26%"
+        },
+        {
+          "base_rate": 0.005,
+          "base_rate_pct": "0.500%",
+          "tpr": 0.9210170408439275,
+          "fpr": 0.7288428324697754,
+          "operational_precision": 0.006310032659550829,
+          "operational_precision_pct": "0.63%"
+        },
+        {
+          "base_rate": 0.001,
+          "base_rate_pct": "0.100%",
+          "tpr": 0.9210170408439275,
+          "fpr": 0.7288428324697754,
+          "operational_precision": 0.0012633371956177312,
+          "operational_precision_pct": "0.13%"
+        },
+        {
+          "base_rate": 0.0001,
+          "base_rate_pct": "0.010%",
+          "tpr": 0.9210170408439275,
+          "fpr": 0.7288428324697754,
+          "operational_precision": 0.00012636369817610249,
+          "operational_precision_pct": "0.01%"
+        }
+      ]
+    },
+    "char_lr": {
+      "uncalibrated": {
+        "accuracy": 0.8383110195674562,
+        "roc_auc": 0.8905678085625137,
+        "pr_auc": 0.9638362181265218,
+        "macro_f1": 0.7622548978326265,
+        "precision": 0.8729508196721312,
+        "recall": 0.9218285096023803,
+        "fpr": 0.4283246977547496,
+        "tpr": 0.9218285096023803,
+        "brier": 0.1118648528363874,
+        "ece": 0.024046928889870756,
+        "nll": 0.3488535770128957,
+        "confusion_matrix": {
+          "tn": 662,
+          "fp": 496,
+          "fn": 289,
+          "tp": 3408
+        }
+      },
+      "calibrated": {
+        "accuracy": 0.8224510813594232,
+        "roc_auc": 0.8905678085625137,
+        "pr_auc": 0.9638362181265218,
+        "macro_f1": 0.6949190622570658,
+        "precision": 0.8298813125436351,
+        "recall": 0.9645658642142277,
+        "fpr": 0.6312607944732297,
+        "tpr": 0.9645658642142277,
+        "brier": 0.1204084650037093,
+        "ece": 0.05836350702555756,
+        "nll": 0.36666538874014776,
+        "confusion_matrix": {
+          "tn": 427,
+          "fp": 731,
+          "fn": 131,
+          "tp": 3566
+        }
+      },
+      "bootstrap_95_ci": {
+        "accuracy": {
+          "mean": 0.8224652935118435,
+          "ci_95_low": 0.811740473738414,
+          "ci_95_high": 0.8327497425334707,
+          "std": 0.005358828907942209
+        },
+        "roc_auc": {
+          "mean": 0.8905809977971555,
+          "ci_95_low": 0.8813261014972158,
+          "ci_95_high": 0.8992628261656548,
+          "std": 0.004789353093277734
+        },
+        "pr_auc": {
+          "mean": 0.9638645098067216,
+          "ci_95_low": 0.9597949784352836,
+          "ci_95_high": 0.9675992579130525,
+          "std": 0.002035219604003278
+        },
+        "macro_f1": {
+          "mean": 0.6948021908795223,
+          "ci_95_low": 0.6782957177812649,
+          "ci_95_high": 0.7112244654476102,
+          "std": 0.008375919718172765
+        },
+        "precision": {
+          "mean": 0.8299297748606134,
+          "ci_95_low": 0.818373016018496,
+          "ci_95_high": 0.8406172302083486,
+          "std": 0.005595696137811145
+        },
+        "recall": {
+          "mean": 0.9645356583457767,
+          "ci_95_low": 0.9581530340171318,
+          "ci_95_high": 0.9702547224061296,
+          "std": 0.0030665272719151413
+        },
+        "fpr": {
+          "mean": 0.631304143675895,
+          "ci_95_low": 0.6030921249056007,
+          "ci_95_high": 0.658806482370382,
+          "std": 0.014087758691891772
+        },
+        "tpr": {
+          "mean": 0.9645356583457767,
+          "ci_95_low": 0.9581530340171318,
+          "ci_95_high": 0.9702547224061296,
+          "std": 0.0030665272719151413
+        }
+      },
+      "base_rate_table": [
+        {
+          "base_rate": 0.1,
+          "base_rate_pct": "10.00%",
+          "tpr": 0.9645658642142277,
+          "fpr": 0.6312607944732297,
+          "operational_precision": 0.1451366971119877,
+          "operational_precision_pct": "14.51%"
+        },
+        {
+          "base_rate": 0.05,
+          "base_rate_pct": "5.00%",
+          "tpr": 0.9645658642142277,
+          "fpr": 0.6312607944732297,
+          "operational_precision": 0.07443487318118745,
+          "operational_precision_pct": "7.44%"
+        },
+        {
+          "base_rate": 0.01,
+          "base_rate_pct": "1.00%",
+          "tpr": 0.9645658642142277,
+          "fpr": 0.6312607944732297,
+          "operational_precision": 0.015199735571889451,
+          "operational_precision_pct": "1.52%"
+        },
+        {
+          "base_rate": 0.005,
+          "base_rate_pct": "0.500%",
+          "tpr": 0.9645658642142277,
+          "fpr": 0.6312607944732297,
+          "operational_precision": 0.0076198785706200435,
+          "operational_precision_pct": "0.76%"
+        },
+        {
+          "base_rate": 0.001,
+          "base_rate_pct": "0.100%",
+          "tpr": 0.9645658642142277,
+          "fpr": 0.6312607944732297,
+          "operational_precision": 0.0015271926462140787,
+          "operational_precision_pct": "0.15%"
+        },
+        {
+          "base_rate": 0.0001,
+          "base_rate_pct": "0.010%",
+          "tpr": 0.9645658642142277,
+          "fpr": 0.6312607944732297,
+          "operational_precision": 0.0001527918328472445,
+          "operational_precision_pct": "0.02%"
+        }
+      ]
+    },
+    "laya": {
+      "roc_auc": 0.973574592291841,
+      "macro_f1": 0.9074713372518265,
+      "accuracy": 0.9285272914521112,
+      "brier_uncalibrated": 0.06701509654521942,
+      "brier_calibrated": 0.0501868911087513,
+      "ece_uncalibrated": 0.06492300883135027,
+      "ece_calibrated": 0.01988731670576066,
+      "fpr_at_99_tpr": 0.6053540587219344,
+      "position_gap": 0.00772683322429657,
+      "abstain_band": {
+        "lo": 0.49959036707878113,
+        "hi": 0.9845972657203674,
+        "targets_attainable": true,
+        "max_fpr": 0.01,
+        "max_fnr": 0.05
+      },
+      "band_test_report": {
+        "coverage": 0.8554067971163749,
+        "review_rate": 0.1445932028836251,
+        "fpr_on_decided": 0.01468048359240069,
+        "fnr_on_decided": 0.053827427644035704,
+        "accuracy_on_decided": 0.9479894052492175
+      }
+    }
+  },
+  "probes_audit": {
+    "roy_rf_probes": [
+      {
+        "name": "accounts.google.com/ServiceLogin",
+        "url": "https://accounts.google.com/ServiceLogin",
+        "truth": "BENIGN",
+        "pred": "BENIGN",
+        "prob_phish": 0.40079932939171115,
+        "correct": true,
+        "category": "Enterprise Benign Auth",
+        "notes": "Google accounts login endpoint"
+      },
+      {
+        "name": "github.com/torvalds/linux/commit",
+        "url": "https://github.com/torvalds/linux/commit/80b551db8f8046",
+        "truth": "BENIGN",
+        "pred": "PHISH",
+        "prob_phish": 0.7819547373219119,
+        "correct": false,
+        "category": "Deep Tech Path",
+        "notes": "Legitimate code commit hash"
+      },
+      {
+        "name": "paypal.com/signin?returnUri=...",
+        "url": "https://www.paypal.com/signin?returnUri=%2Fmyaccount%2Fsummary",
+        "truth": "BENIGN",
+        "pred": "PHISH",
+        "prob_phish": 0.967499975216855,
+        "correct": false,
+        "category": "Enterprise Benign Auth",
+        "notes": "Legitimate PayPal login with redirect URI"
+      },
+      {
+        "name": "docs.aws.amazon.com/s3/index.html",
+        "url": "https://docs.aws.amazon.com/s3/index.html",
+        "truth": "BENIGN",
+        "pred": "BENIGN",
+        "prob_phish": 0.24272253653391113,
+        "correct": true,
+        "category": "Cloud Docs",
+        "notes": "AWS documentation deep hierarchy"
+      },
+      {
+        "name": "appleid.apple.com/sign-in",
+        "url": "https://appleid.apple.com/sign-in",
+        "truth": "BENIGN",
+        "pred": "PHISH",
+        "prob_phish": 0.6612096407676306,
+        "correct": false,
+        "category": "Enterprise Benign Auth",
+        "notes": "Apple ID login portal"
+      },
+      {
+        "name": "paypal.com.account-verification-notice.top/login.php",
+        "url": "https://paypal.com.account-verification-notice.top/login.php",
+        "truth": "PHISH",
+        "pred": "PHISH",
+        "prob_phish": 0.9890794221255338,
+        "correct": true,
+        "category": "Deceptive Phish",
+        "notes": "Brand spoofing subdomain on untrusted TLD"
+      },
+      {
+        "name": "http://192.168.1.1:8080/secure/bank/index.html",
+        "url": "http://192.168.1.1:8080/secure/bank/index.html",
+        "truth": "PHISH",
+        "pred": "PHISH",
+        "prob_phish": 0.9173731072237166,
+        "correct": true,
+        "category": "RFC-1918 Private IP / Lab Probe",
+        "notes": "Private LAN IP space (non-routable on public Internet)"
+      },
+      {
+        "name": "https://qrco.de/bf6TbJSjcnaksmcwe4iwefoSc",
+        "url": "https://qrco.de/bf6TbJSjcnaksmcwe4iwefoSc",
+        "truth": "PHISH",
+        "pred": "PHISH",
+        "prob_phish": 0.9826351307363603,
+        "correct": true,
+        "category": "Obfuscated Phish",
+        "notes": "QR-code redirect hosting malware/credential harvest"
+      }
+    ],
+    "char_lr_probes": [
+      {
+        "name": "accounts.google.com/ServiceLogin",
+        "url": "https://accounts.google.com/ServiceLogin",
+        "truth": "BENIGN",
+        "pred": "PHISH",
+        "prob_phish": 0.8673553134728319,
+        "correct": false,
+        "category": "Enterprise Benign Auth",
+        "notes": "Google accounts login endpoint"
+      },
+      {
+        "name": "github.com/torvalds/linux/commit",
+        "url": "https://github.com/torvalds/linux/commit/80b551db8f8046",
+        "truth": "BENIGN",
+        "pred": "PHISH",
+        "prob_phish": 0.8511032736632655,
+        "correct": false,
+        "category": "Deep Tech Path",
+        "notes": "Legitimate code commit hash"
+      },
+      {
+        "name": "paypal.com/signin?returnUri=...",
+        "url": "https://www.paypal.com/signin?returnUri=%2Fmyaccount%2Fsummary",
+        "truth": "BENIGN",
+        "pred": "PHISH",
+        "prob_phish": 0.6142931587067779,
+        "correct": false,
+        "category": "Enterprise Benign Auth",
+        "notes": "Legitimate PayPal login with redirect URI"
+      },
+      {
+        "name": "docs.aws.amazon.com/s3/index.html",
+        "url": "https://docs.aws.amazon.com/s3/index.html",
+        "truth": "BENIGN",
+        "pred": "PHISH",
+        "prob_phish": 0.6001032211452587,
+        "correct": false,
+        "category": "Cloud Docs",
+        "notes": "AWS documentation deep hierarchy"
+      },
+      {
+        "name": "appleid.apple.com/sign-in",
+        "url": "https://appleid.apple.com/sign-in",
+        "truth": "BENIGN",
+        "pred": "PHISH",
+        "prob_phish": 0.9171455691169416,
+        "correct": false,
+        "category": "Enterprise Benign Auth",
+        "notes": "Apple ID login portal"
+      },
+      {
+        "name": "paypal.com.account-verification-notice.top/login.php",
+        "url": "https://paypal.com.account-verification-notice.top/login.php",
+        "truth": "PHISH",
+        "pred": "PHISH",
+        "prob_phish": 0.9929376497315403,
+        "correct": true,
+        "category": "Deceptive Phish",
+        "notes": "Brand spoofing subdomain on untrusted TLD"
+      },
+      {
+        "name": "http://192.168.1.1:8080/secure/bank/index.html",
+        "url": "http://192.168.1.1:8080/secure/bank/index.html",
+        "truth": "PHISH",
+        "pred": "PHISH",
+        "prob_phish": 0.747093371992186,
+        "correct": true,
+        "category": "RFC-1918 Private IP / Lab Probe",
+        "notes": "Private LAN IP space (non-routable on public Internet)"
+      },
+      {
+        "name": "https://qrco.de/bf6TbJSjcnaksmcwe4iwefoSc",
+        "url": "https://qrco.de/bf6TbJSjcnaksmcwe4iwefoSc",
+        "truth": "PHISH",
+        "pred": "PHISH",
+        "prob_phish": 0.9966212231785948,
+        "correct": true,
+        "category": "Obfuscated Phish",
+        "notes": "QR-code redirect hosting malware/credential harvest"
+      }
+    ],
+    "laya_probes": [
+      {
+        "name": "accounts.google.com/ServiceLogin",
+        "url": "https://accounts.google.com/ServiceLogin",
+        "truth": "BENIGN",
+        "pred": "PHISH",
+        "p_phish": 0.9999091625213623,
+        "correct": false
+      },
+      {
+        "name": "github.com/torvalds/linux/commit",
+        "url": "https://github.com/torvalds/linux/commit/80b551db8f8046",
+        "truth": "BENIGN",
+        "pred": "BENIGN",
+        "p_phish": 2.6785044610733166e-05,
+        "correct": true
+      },
+      {
+        "name": "paypal.com/signin?returnUri=...",
+        "url": "https://www.paypal.com/signin?returnUri=%2Fmyaccount%2Fsummary",
+        "truth": "BENIGN",
+        "pred": "BENIGN",
+        "p_phish": 4.912223812425509e-05,
+        "correct": true
+      },
+      {
+        "name": "docs.aws.amazon.com/s3/index.html",
+        "url": "https://docs.aws.amazon.com/s3/index.html",
+        "truth": "BENIGN",
+        "pred": "BENIGN",
+        "p_phish": 1.4369261407409795e-06,
+        "correct": true
+      },
+      {
+        "name": "appleid.apple.com/sign-in",
+        "url": "https://appleid.apple.com/sign-in",
+        "truth": "BENIGN",
+        "pred": "PHISH",
+        "p_phish": 0.9965053796768188,
+        "correct": false
+      },
+      {
+        "name": "paypal.com.account-notice.top",
+        "url": "https://paypal.com.account-verification-notice.top/login.php",
+        "truth": "PHISH",
+        "pred": "PHISH",
+        "p_phish": 0.9999917149543762,
+        "correct": true
+      },
+      {
+        "name": "http://192.168.1.1:8080/bank",
+        "url": "http://192.168.1.1:8080/secure/bank/index.html",
+        "truth": "PHISH",
+        "pred": "BENIGN",
+        "p_phish": 0.03208465501666069,
+        "correct": false
+      },
+      {
+        "name": "https://qrco.de/bf6TbJSjcnak",
+        "url": "https://qrco.de/bf6TbJSjcnaksmcwe4iwefoSc",
+        "truth": "PHISH",
+        "pred": "PHISH",
+        "p_phish": 0.9999978542327881,
+        "correct": true
+      }
+    ]
+  }
+}

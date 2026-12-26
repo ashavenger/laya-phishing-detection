@@ -1,0 +1,90 @@
+# Bytecode & Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environment & credentials
+.env
+.env.*
+*.pem
+*.key
+AGENTS.md
+upload_to_catbox.py
+/cyber_whaling_defense.jpg
+
+# Large model checkpoints (hosted on GitHub Releases v1.0.0-weights)
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.onnx
+*.rar
+laya_finetuned_output/
+laya_v2_output/
+laya_v3/output/*.pt
+laya_v3/output/*.safetensors
+
+# Training datasets bundled in GitHub Releases (laya_training_datasets.zip)
+data/raw/english/phishtank_valid.csv
+data/processed/english_train.parquet
+laya_v3/english_train_v3.parquet
+laya_v3/english_train_v4.parquet
+
+# Local crawl/TLD caches & raw scratch output
+data/.tld_cache/
+laya_v3/cache/
+out/
+New folder/
+
+# Third-party baseline reference PDF (Roy et al., IEEE TCE 2024)
+url.pdf
+
+# Scratch slide-rendering, thumbnail inspection & debug artifacts
+canva_thumbs/
+canva_new_thumbs/
+thumbs_inspect/
+pptx_export_check/
+template_*.png
+ref_col*.png
+crop_*.py
+crop_right_full.png
+crop_wallpaper.py
+home_screen_crop.png
+right_panel_crop.png
+quiet_wisdom*
+create_quiet_wisdom_panel.py
+slide_*.png
+slide11_*.png
+verified_*.png
+test_playwright.png
+test_colors.py
+ops_args.json
+fix_col3_header.json
+benchmark_3col_payload.json
+final_infographic_payload.json
+inspect_*.py
+check_late_slides.py
+check_template_pages.py
+find_3col_template.py
+prep_benchmark_ops.py
+prep_final_ops.py
+render_*.py
+build_master_deck.py
+build_native_master.py
+com_master_build.py
+animate_laya_deck.py
+generate_benchmark_infographic.py
+test_slide_rebuild.py
+laya_arch_*.html
+laya_arch_*.png
+benchmarks_analytical_infographic.*
+phreshphish_benchmark_leaderboard.*
+laya_auc_roc_curves.png
+*.pptx
+*.pdf
+!laya_v3/term_paper.pdf
+!presentations/*.pptx
+!presentations/*.pdf

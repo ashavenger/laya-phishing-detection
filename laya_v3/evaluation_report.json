@@ -1,0 +1,119 @@
+{
+  "val_metrics": {
+    "auc": 0.9748952900052247,
+    "macro_f1": 0.9164220838618065,
+    "accuracy": 0.9329047810365608,
+    "brier": 0.06224920600652695,
+    "fpr_at_99_tpr": 0.43615344193378874,
+    "position_gap": 0.005875231698155403
+  },
+  "test_metrics": {
+    "auc": 0.973574592291841,
+    "macro_f1": 0.9074713372518265,
+    "accuracy": 0.9285272914521112,
+    "brier": 0.06701509654521942,
+    "fpr_at_99_tpr": 0.6053540587219344,
+    "position_gap": 0.00772683322429657
+  },
+  "calibration": {
+    "best_calibrator": "beta",
+    "temperature_global": 3.083273453054289,
+    "test_ece_uncalibrated": 0.06492300883135027,
+    "test_ece_calibrated": 0.01988731670576066,
+    "test_brier_calibrated": 0.0501868911087513,
+    "abstain_band": {
+      "lo": 0.49959036707878113,
+      "hi": 0.9845972657203674,
+      "targets_attainable": true,
+      "max_fpr": 0.01,
+      "max_fnr": 0.05
+    },
+    "conformal_q0": 0.7268747687339783,
+    "conformal_q1": 0.5025010704994202,
+    "conformal_coverage": {
+      "phishing": 0.9464430619421152,
+      "legit": 0.9369602763385146
+    },
+    "band_test_report": {
+      "coverage": 0.8554067971163749,
+      "review_rate": 0.1445932028836251,
+      "fpr_on_decided": 0.01468048359240069,
+      "fnr_on_decided": 0.053827427644035704,
+      "accuracy_on_decided": 0.9479894052492175
+    },
+    "conformal_test_report": {
+      "coverage": 0.9802265705458291,
+      "review_rate": 0.019773429454170932,
+      "fpr_on_decided": 0.06303972366148532,
+      "fnr_on_decided": 0.05355693805788477,
+      "accuracy_on_decided": 0.9430552637108637
+    }
+  },
+  "probes": [
+    {
+      "name": "accounts.google.com/ServiceLogin",
+      "url": "https://accounts.google.com/ServiceLogin",
+      "truth": "BENIGN",
+      "pred": "PHISH",
+      "p_phish": 0.9999091625213623,
+      "correct": false
+    },
+    {
+      "name": "github.com/torvalds/linux/commit",
+      "url": "https://github.com/torvalds/linux/commit/80b551db8f8046",
+      "truth": "BENIGN",
+      "pred": "BENIGN",
+      "p_phish": 2.6785044610733166e-05,
+      "correct": true
+    },
+    {
+      "name": "paypal.com/signin?returnUri=...",
+      "url": "https://www.paypal.com/signin?returnUri=%2Fmyaccount%2Fsummary",
+      "truth": "BENIGN",
+      "pred": "BENIGN",
+      "p_phish": 4.912223812425509e-05,
+      "correct": true
+    },
+    {
+      "name": "docs.aws.amazon.com/s3/index.html",
+      "url": "https://docs.aws.amazon.com/s3/index.html",
+      "truth": "BENIGN",
+      "pred": "BENIGN",
+      "p_phish": 1.4369261407409795e-06,
+      "correct": true
+    },
+    {
+      "name": "appleid.apple.com/sign-in",
+      "url": "https://appleid.apple.com/sign-in",
+      "truth": "BENIGN",
+      "pred": "PHISH",
+      "p_phish": 0.9965053796768188,
+      "correct": false
+    },
+    {
+      "name": "paypal.com.account-notice.top",
+      "url": "https://paypal.com.account-verification-notice.top/login.php",
+      "truth": "PHISH",
+      "pred": "PHISH",
+      "p_phish": 0.9999917149543762,
+      "correct": true
+    },
+    {
+      "name": "http://192.168.1.1:8080/bank",
+      "url": "http://192.168.1.1:8080/secure/bank/index.html",
+      "truth": "PHISH",
+      "pred": "BENIGN",
+      "p_phish": 0.03208465501666069,
+      "correct": false
+    },
+    {
+      "name": "https://qrco.de/bf6TbJSjcnak",
+      "url": "https://qrco.de/bf6TbJSjcnaksmcwe4iwefoSc",
+      "truth": "PHISH",
+      "pred": "PHISH",
+      "p_phish": 0.9999978542327881,
+      "correct": true
+    }
+  ],
+  "probe_acc": 0.625
+}

@@ -1,0 +1,69 @@
+{
+  "probe_accuracy": 0.875,
+  "probes": [
+    {
+      "name": "accounts.google.com/ServiceLogin",
+      "url": "https://accounts.google.com/ServiceLogin?service=mail",
+      "truth": "BENIGN",
+      "pred": "BENIGN",
+      "p_phish": 0.003669,
+      "correct": true
+    },
+    {
+      "name": "appleid.apple.com/sign-in",
+      "url": "https://appleid.apple.com/sign-in",
+      "truth": "BENIGN",
+      "pred": "BENIGN",
+      "p_phish": 0.002672,
+      "correct": true
+    },
+    {
+      "name": "github.com/torvalds/linux/commit",
+      "url": "https://github.com/torvalds/linux/commit/1a2b3c4d5e6f",
+      "truth": "BENIGN",
+      "pred": "BENIGN",
+      "p_phish": 0.001858,
+      "correct": true
+    },
+    {
+      "name": "paypal.com/signin?returnUri=...",
+      "url": "https://www.paypal.com/signin?returnUri=https%3A%2F%2Fwww.paypal.com%2Fmyaccount%2Fsummary",
+      "truth": "BENIGN",
+      "pred": "PHISH",
+      "p_phish": 0.627395,
+      "correct": false
+    },
+    {
+      "name": "docs.aws.amazon.com/s3/index.html",
+      "url": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/Welcome.html",
+      "truth": "BENIGN",
+      "pred": "BENIGN",
+      "p_phish": 0.070701,
+      "correct": true
+    },
+    {
+      "name": "paypal.com.account-verification-notice.top",
+      "url": "http://paypal.com.account-verification-notice.top/login.php",
+      "truth": "PHISH",
+      "pred": "PHISH",
+      "p_phish": 0.999986,
+      "correct": true
+    },
+    {
+      "name": "qrco.de/bf6TbJSjcnaksmcwe4iwefoSc",
+      "url": "https://qrco.de/bf6TbJSjcnaksmcwe4iwefoSc",
+      "truth": "PHISH",
+      "pred": "PHISH",
+      "p_phish": 0.999914,
+      "correct": true
+    },
+    {
+      "name": "http://192.168.1.1:8080/bank",
+      "url": "http://192.168.1.1:8080/bank/login",
+      "truth": "PHISH",
+      "pred": "PHISH",
+      "p_phish": 0.987374,
+      "correct": true
+    }
+  ]
+}

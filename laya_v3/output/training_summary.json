@@ -1,0 +1,9 @@
+{
+  "training_time_seconds": 1047.7091879844666,
+  "training_time_minutes": 17.46181979974111,
+  "throughput_urls_per_sec": 475.56612628215987,
+  "total_samples": 498255,
+  "test_sample_auc": 0.9956380701137221,
+  "test_sample_accuracy": 0.965,
+  "test_sample_macro_f1": 0.9646999196650857
+}

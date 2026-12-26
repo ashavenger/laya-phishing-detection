@@ -1,0 +1,142 @@
+{
+  "overall_test": {
+    "roy_rf": {
+      "auc": 0.8495295396584917,
+      "accuracy": 0.7894953656024717,
+      "macro_f1": 0.7454785576196645,
+      "brier": 0.15935146948860685,
+      "ece": 0.15743209315584564,
+      "fpr": 0.21675302245250433
+    },
+    "laya": {
+      "auc": 0.973574592291841,
+      "macro_f1": 0.9074713372518265,
+      "accuracy": 0.9285272914521112,
+      "brier": 0.06701509654521942,
+      "fpr_at_99_tpr": 0.6053540587219344,
+      "position_gap": 0.00772683322429657
+    }
+  },
+  "probes": [
+    {
+      "name": "github.com/torvalds/linux/commit",
+      "url": "https://github.com/torvalds/linux/commit/80b551db8f8046",
+      "truth": "BENIGN",
+      "roy": {
+        "pred": "PHISH",
+        "p_phish": 0.5678880100319145,
+        "correct": false
+      },
+      "laya": {
+        "pred": "BENIGN",
+        "p_phish": 2.6785044610733166e-05,
+        "correct": true
+      }
+    },
+    {
+      "name": "paypal.com/signin?returnUri=...",
+      "url": "https://www.paypal.com/signin?returnUri=%2Fmyaccount%2Fsummary",
+      "truth": "BENIGN",
+      "roy": {
+        "pred": "BENIGN",
+        "p_phish": 0.46069004121645707,
+        "correct": true
+      },
+      "laya": {
+        "pred": "BENIGN",
+        "p_phish": 4.912223812425509e-05,
+        "correct": true
+      }
+    },
+    {
+      "name": "docs.aws.amazon.com/s3/index.html",
+      "url": "https://docs.aws.amazon.com/s3/index.html",
+      "truth": "BENIGN",
+      "roy": {
+        "pred": "BENIGN",
+        "p_phish": 0.18556906793545289,
+        "correct": true
+      },
+      "laya": {
+        "pred": "BENIGN",
+        "p_phish": 1.4369261407409795e-06,
+        "correct": true
+      }
+    },
+    {
+      "name": "paypal.com.account-notice.top",
+      "url": "https://paypal.com.account-verification-notice.top/login.php",
+      "truth": "PHISH",
+      "roy": {
+        "pred": "PHISH",
+        "p_phish": 0.529240498222986,
+        "correct": true
+      },
+      "laya": {
+        "pred": "PHISH",
+        "p_phish": 0.9999917149543762,
+        "correct": true
+      }
+    },
+    {
+      "name": "https://qrco.de/bf6TbJSjcnak",
+      "url": "https://qrco.de/bf6TbJSjcnaksmcwe4iwefoSc",
+      "truth": "PHISH",
+      "roy": {
+        "pred": "PHISH",
+        "p_phish": 0.9733133434492962,
+        "correct": true
+      },
+      "laya": {
+        "pred": "PHISH",
+        "p_phish": 0.9999978542327881,
+        "correct": true
+      }
+    },
+    {
+      "name": "accounts.google.com/ServiceLogin",
+      "url": "https://accounts.google.com/ServiceLogin",
+      "truth": "BENIGN",
+      "roy": {
+        "pred": "PHISH",
+        "p_phish": 0.5837049675095015,
+        "correct": false
+      },
+      "laya": {
+        "pred": "PHISH",
+        "p_phish": 0.9999091625213623,
+        "correct": false
+      }
+    },
+    {
+      "name": "appleid.apple.com/sign-in",
+      "url": "https://appleid.apple.com/sign-in",
+      "truth": "BENIGN",
+      "roy": {
+        "pred": "BENIGN",
+        "p_phish": 0.3139090973849932,
+        "correct": true
+      },
+      "laya": {
+        "pred": "PHISH",
+        "p_phish": 0.9965053796768188,
+        "correct": false
+      }
+    },
+    {
+      "name": "http://192.168.1.1:8080/bank",
+      "url": "http://192.168.1.1:8080/secure/bank/index.html",
+      "truth": "PHISH",
+      "roy": {
+        "pred": "PHISH",
+        "p_phish": 0.5348911070146692,
+        "correct": true
+      },
+      "laya": {
+        "pred": "BENIGN",
+        "p_phish": 0.03208465501666069,
+        "correct": false
+      }
+    }
+  ]
+}
