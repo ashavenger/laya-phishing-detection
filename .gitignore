@@ -86,5 +86,6 @@ laya_auc_roc_curves.png
 *.pptx
 *.pdf
 !laya_v3/term_paper.pdf
+!Laya_Phishing_Detection_SOTA_Kinetic_Morph_v4.pptx
 !presentations/*.pptx
 !presentations/*.pdf

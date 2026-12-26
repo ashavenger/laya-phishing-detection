@@ -6,7 +6,7 @@
     if here().page() > 1 {
       align(center)[
         #text(size: 7.3pt, fill: rgb("#475569"))[
-          *Laya: Neutralizing Shortcut Learning in Phishing URL Detection* --- Ayush Kumar Pal, Katroth Srikanth, T Harshith, Prof. Karm Veer Arya (ABV-IIITM Gwalior, 2026)
+          *Laya: Neutralizing Shortcut Learning in Phishing URL Detection* --- Ayush Kumar Pal (ABV-IIITM Gwalior, 2026)
         ]
       ]
     }
@@ -92,27 +92,10 @@
     ]
 
     #v(0.65em)
-    #grid(
-      columns: (1fr, 1fr, 1fr, 1.15fr),
-      gutter: 8pt,
-      align: center,
-      [
-        #text(weight: "bold", size: 9.2pt)[Ayush Kumar Pal] \
-        #text(size: 7.9pt)[Roll No. `2026 MIS-04`]
-      ],
-      [
-        #text(weight: "bold", size: 9.2pt)[Katroth Srikanth] \
-        #text(size: 7.9pt)[Roll No. `2026 MIS-07`]
-      ],
-      [
-        #text(weight: "bold", size: 9.2pt)[T Harshith] \
-        #text(size: 7.9pt)[Roll No. `2026 MIS-14`]
-      ],
-      [
-        #text(weight: "bold", size: 9.2pt)[Prof. Karm Veer Arya] \
-        #text(size: 7.9pt)[Faculty Supervisor]
-      ]
-    )
+    #align(center)[
+      #text(weight: "bold", size: 9.8pt)[Ayush Kumar Pal] \
+      #text(size: 8.2pt)[Roll No. `2026 MIS-04`]
+    ]
 
     #v(0.45em)
     #text(size: 8.0pt, style: "italic", fill: rgb("#334155"))[

@@ -18,7 +18,7 @@
   <a href="laya_v3/term_paper.pdf">
     <img src="https://img.shields.io/badge/Paper-Term_Paper_PDF-EF4444?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Term Paper PDF"/>
   </a>
-  <a href="presentations/Laya_Phishing_Detection_SOTA_Kinetic_Morph_v4.pptx">
+  <a href="Laya_Phishing_Detection_SOTA_Kinetic_Morph_v4.pptx">
     <img src="https://img.shields.io/badge/Slides-Kinetic_Morph_v4_PPTX-D97706?style=for-the-badge&logo=microsoftpowerpoint&logoColor=white" alt="Kinetic Morph v4 Presentation"/>
   </a>
 </p>
@@ -172,7 +172,7 @@ This repository acts as both complete reproducible research archive and permanen
 
 ### Research Paper & Presentation Decks (In Git)
 * **Complete Term Paper:** [`laya_v3/term_paper.pdf`](laya_v3/term_paper.pdf) (Typst source: [`laya_v3/paper.typ`](laya_v3/paper.typ) & [`laya_v3/references.bib`](laya_v3/references.bib))
-* **Final Kinetic Morph Presentation:** [`presentations/Laya_Phishing_Detection_SOTA_Kinetic_Morph_v4.pptx`](presentations/Laya_Phishing_Detection_SOTA_Kinetic_Morph_v4.pptx)
+* **Final Kinetic Morph Presentation:** [`Laya_Phishing_Detection_SOTA_Kinetic_Morph_v4.pptx`](Laya_Phishing_Detection_SOTA_Kinetic_Morph_v4.pptx) *(also mirrored under [`presentations/`](presentations/Laya_Phishing_Detection_SOTA_Kinetic_Morph_v4.pptx))*
 * **Evolutionary Journey Deck:** [`presentations/Laya_Phishing_Detection_Journey.pptx`](presentations/Laya_Phishing_Detection_Journey.pptx)
 * **Executive Reference Deck & PDF:** [`presentations/Laya_Phishing_Detection_Final.pptx`](presentations/Laya_Phishing_Detection_Final.pptx) • [`presentations/Laya_Phishing_Detection_Final.pdf`](presentations/Laya_Phishing_Detection_Final.pdf)
 * **Animated Defense Overview:** [`presentations/Phishing_URL_Detection_Animated_SOTA.pptx`](presentations/Phishing_URL_Detection_Animated_SOTA.pptx)
@@ -263,17 +263,14 @@ modal run laya_v3/modal_train_h100.py
 
 ---
 
-## 👥 Research Team & Attribution
+## 👤 Author & Attribution
 
 **Department of Computer Science and Engineering**
 *Atal Bihari Vajpayee – Indian Institute of Information Technology and Management (ABV-IIITM), Gwalior, India (2026)*
 
-| Contributor | Role / Roll No. |
+| Author | Role / Roll No. |
 | :--- | :--- |
-| **Ayush Kumar Pal** | Lead Author & Systems Architect (`2026 MIS-04`) |
-| **Katroth Srikanth** | Co-Author & Research Collaborator (`2026 MIS-07`) |
-| **T Harshith** | Co-Author & Research Collaborator (`2026 MIS-14`) |
-| **Prof. Karm Veer Arya** | Faculty Supervisor (Professor, CSE) |
+| **Ayush Kumar Pal** | Author & Systems Architect (`2026 MIS-04`) |
 
 ---
 
